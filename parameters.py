@@ -40,8 +40,8 @@ class ReactorParameters:
     alpha_M: float = -1.0e-4   # delta rho / K
 
     # Thermal response
-    tau_f: float = 5.0         # s
-    tau_m: float = 30.0        # s
+    tau_f: float = 0.000215        # s
+    tau_m: float = 0.000215       # s
 
     K_f: float = 250.0         # K, per unit relative power
     K_m: float = 30.0          # K, per unit relative power
@@ -53,7 +53,7 @@ class ReactorParameters:
     # Reactivity actuator
     rho_max: float = 500e-5       # +/- 500 pcm
     rho_rate_max: float = 20e-5   # 20 pcm/s
-    tau_actuator: float = 2.0     # seconds
+    tau_actuator: float = 0.000215  # seconds
 
 
     @property
